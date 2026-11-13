@@ -150,10 +150,9 @@ exact output and the difference.
   request", have not been requested.
 - Whether the MILP and Q-learning models were run at all for Table 4 cannot be checked from the
   article.
-- The "MATLAB / R" column of "Generator details" gives `rng(0)`. MATLAB treats seed 0 as its
-  default setting, whose first `rand` is 0.8147 (NumPy seed 5489), not 0.5488 (NumPy seed 0; both
-  printed by `checks.py`, item 11), so that column probably does not apply to this seed. It was
-  not checked in MATLAB here; the NumPy replay is the reference.
+- No MATLAB equivalent is given. MATLAB treats seed 0 as its default setting, whose first `rand`
+  is 0.8147 (NumPy seed 5489), not 0.5488 (NumPy seed 0; both printed by `checks.py`, item 11).
+  The NumPy replay is the reference.
 
 ## Status
 
