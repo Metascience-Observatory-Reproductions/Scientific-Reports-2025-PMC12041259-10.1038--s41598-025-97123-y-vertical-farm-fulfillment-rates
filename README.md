@@ -193,14 +193,14 @@ cover the rest of the reproduction.
 
 | block | where | Python (NumPy) | MATLAB / R | stream positions | values reproduced |
 |---|---|---|---|---|---|
-| F1B1 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(34)` | `rng(0)`, then `85 + 75 * rand(34, 1)` | 0–33 | 34 of 34 |
-| F1B2 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(84)` | `rng(0)`, then `55 + 19 * rand(84, 1)` | 50–83 | 34 of 34 |
-| F1B3 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(50)` | `rng(0)`, then `85 + 75 * rand(50, 1)` | 18–49 | 32 of 32 |
-| F1B4 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(100)` | `rng(0)`, then `55 + 19 * rand(100, 1)` | 68–99 | 32 of 32 |
-| F1B5 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(68)` | `rng(0)`, then `55 + 19 * rand(68, 1)` | 50–67 | 18 of 18 |
-| F1B6 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(18)` | `rng(0)`, then `85 + 75 * rand(18, 1)` | 0–17 | 18 of 18 |
-| F1B7 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(100)` | `rng(0)`, then `55 + 19 * rand(100, 1)` | 84–99 | 16 of 16 |
-| F1B8 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(50)` | `rng(0)`, then `85 + 75 * rand(50, 1)` | 34–49 | 16 of 16 |
+| F1B1 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(34)` | — | 0–33 | 34 of 34 |
+| F1B2 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(84)` | — | 50–83 | 34 of 34 |
+| F1B3 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(50)` | — | 18–49 | 32 of 32 |
+| F1B4 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(100)` | — | 68–99 | 32 of 32 |
+| F1B5 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(68)` | — | 50–67 | 18 of 18 |
+| F1B6 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(18)` | — | 0–17 | 18 of 18 |
+| F1B7 | Table 4, column 'FR (MILP)' | `np.random.seed(0)`, then `55 + 19 * np.random.random_sample(100)` | — | 84–99 | 16 of 16 |
+| F1B8 | Table 4, column 'Demand' | `np.random.seed(0)`, then `85 + 75 * np.random.random_sample(50)` | — | 34–49 | 16 of 16 |
 
 - **Stream positions** are 0-based draws after seeding. A block starting at position *k* takes
   the values that follow the first *k* draws; the code draws through the block's last position
